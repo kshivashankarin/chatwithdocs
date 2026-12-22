@@ -1,0 +1,5 @@
+azure:
+  end_point: https://ap-azureopenai.openai.azure.com/
+  api_key: AZURE_API_KEY
+  models: 
+    - gpt-4.1-mini

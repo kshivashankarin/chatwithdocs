@@ -7,7 +7,11 @@ authors = [
     { name = "Shiva Shankar K", email = "shivashankark.ext@calibo.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.7.1",
+    "langchain-openai>=1.8.11",
+]
 
 [project.scripts]
 chatwithdocs = "chatwithdocs:main"
